@@ -2,15 +2,21 @@ package main
 
 import "fmt"
 
-// func main() {
-// 	fmt.Println("My name is Zainab")
-// }
 
 func main() {
 	name := "Zainab"
 	age := 18
 	
-	fmt.Printf("my name is %s and i am %d years old\n", name, age)
-	age = 19
+	if age >= 20 {
+		fmt.Println(name, "is in their twenties or older")
+	} else if age == 18 {
+		fmt.Println(name, "is old enough to be an adult")
+	} else {
+		fmt.Println(name, "is not yet 20")
+	}
+
+	
+	
+	
 }
 
