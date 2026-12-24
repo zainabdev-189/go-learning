@@ -40,12 +40,32 @@ import "fmt"
 // 	fmt.Println("Total: ", total)
 // }
 
-func birthYear(currentYear int, age int) int{
-	return currentYear - age
-}
+// func birthYear(currentYear int, age int) int{
+// 	return currentYear - age
+// }
+
+// func main(){
+// 	age := 18
+// 	year := birthYear(2026, age)
+// 	fmt.Println("Birth Year: ", year)
+// }
+
+// func main() {
+// 	lessons := []string{"variables", "loops", "functions"}
+
+// 	// fmt.Println(lessons)
+// 	// fmt.Println(lessons[0])
+// 	// fmt.Println(len(lessons))
+
+// 	// lessons = append(lessons, "slices")
+// 	// fmt.Println(lessons)
+// 	fmt.Println(lessons[0], lessons[1], lessons[2])
+// }
 
 func main(){
-	age := 18
-	year := birthYear(2026, age)
-	fmt.Println("Birth Year: ", year)
+	lessons := []string{"variables", "loops", "functions", "slices"}
+
+	for i, lesson := range lessons {
+		fmt.Println((i + 1), lesson)
+	}
 }
