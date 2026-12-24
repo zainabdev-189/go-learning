@@ -16,9 +16,36 @@ import "fmt"
 // 	}	
 // }
 
-func main() {
-	for i := 5; i >= 1; i-- {
-		fmt.Println("Lesson", i)
-	}
+// func main() {
+// 	for i := 5; i >= 1; i-- {
+// 		fmt.Println("Lesson", i)
+// 	}
+// }
+
+// func greet(name string, age int ) {
+// 	fmt.Println("Hello,", name, age)
+// }
+
+// func main () {
+// 	greet("zainab", 18)
+	
+// }
+
+// func add(a int, b int) int{
+// 	return a + b
+// }
+
+// func main(){
+// 	total := add(2, 3)
+// 	fmt.Println("Total: ", total)
+// }
+
+func birthYear(currentYear int, age int) int{
+	return currentYear - age
 }
 
+func main(){
+	age := 18
+	year := birthYear(2026, age)
+	fmt.Println("Birth Year: ", year)
+}
