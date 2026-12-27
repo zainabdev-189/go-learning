@@ -2,10 +2,26 @@ package main
 
 import "fmt"
 
-func main(){
-	tasks := []string{"Learn Go", "Push to GitHub", "Build a project"}
+type Task struct {
+	Title string
+	Done bool
+}
+
+
+func main() {
+	tasks := []Task{
+		{Title: "Learn Go", Done: true},
+		{Title: "Push to GitHub", Done: false},
+		{Title: "Build a project", Done: false},
+	}
 
 	for i, task := range tasks {
-		fmt.Println((i + 1), task)
+		box := "[ ]"
+		if (task.Done == true){
+			box = "[x]"
+		}
+		fmt.Println((i + 1), box, task.Title)
 	}
+
+
 }
